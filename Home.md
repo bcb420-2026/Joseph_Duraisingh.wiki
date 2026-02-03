@@ -1,8 +1,13 @@
 Welcome to the Joseph Duraisingh wiki!
+
 About me: 4th year BCB student
+
 Based in: Boston + Toronto
+
 Email: Joseph.duraisingh@mail.utoronto.ca
+
 Fun stuff: Love me my sports teams, games of all kinds, and school events!
+
 
 Here I will be presenting my work and experience in the bcb420 class.
 
