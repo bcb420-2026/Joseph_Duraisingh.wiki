@@ -12,3 +12,5 @@ Fun stuff: Love me my sports teams, games of all kinds, and school events!
 Here I will be presenting my work and experience in the bcb420 class.
 
 Start of journal:
+
+[Data Selection](https://github.com/bcb420-2026/Joseph_Duraisingh/wiki/Homework:-Dataset-selection)
