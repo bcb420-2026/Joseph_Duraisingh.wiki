@@ -15,6 +15,6 @@ Start of journal:
 
 [Data Selection](https://github.com/bcb420-2026/Joseph_Duraisingh/wiki/Homework:-Dataset-selection)
 
-
+[A1 Journal](https://github.com/bcb420-2026/Joseph_Duraisingh/wiki/A1-Journal)
 
 [A2 Journal](https://github.com/bcb420-2026/Joseph_Duraisingh/wiki/A2-Journal)
