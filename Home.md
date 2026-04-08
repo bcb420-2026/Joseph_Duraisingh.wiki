@@ -18,3 +18,5 @@ Start of journal:
 [A1 Journal](https://github.com/bcb420-2026/Joseph_Duraisingh/wiki/A1-Journal)
 
 [A2 Journal](https://github.com/bcb420-2026/Joseph_Duraisingh/wiki/A2-Journal)
+
+[HWs](https://github.com/bcb420-2026/Joseph_Duraisingh/wiki/Homeworks)
